@@ -1,0 +1,4 @@
+1 - ATIVAR O AMBIENTE!
+2 - cd "servidor"
+3 - uvicorn main:app --reload
+4 - No nvavegador: http://127.0.0.1:8000/interface
